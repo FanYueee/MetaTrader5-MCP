@@ -1,0 +1,20 @@
+{
+  "REPLACE_WITH_YOUR_PROJECT_PATH": {
+    "mcpServers": {
+      "mt5-backtest": {
+        "command": "MetaTrader5-MCP",
+        "args": [],
+        "env": {
+          "MT5_TERMINAL_PATH": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+          "MT5_METAEDITOR_PATH": "C:\\Program Files\\MetaTrader 5\\MetaEditor64.exe",
+          "MT5_DATA_PATH": "C:\\Users\\fanyu\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0",
+          "MT5_PORTABLE_MODE": "false",
+          "MT5_PROFILE": "MCPEmpty",
+          "MT5_TIMEOUT_MS": "1800000",
+          "MT5_GENERATE_MARKDOWN_REPORT": "true",
+          "MT5_CLEAN_HTML_REPORT": "false"
+        }
+      }
+    }
+  }
+}

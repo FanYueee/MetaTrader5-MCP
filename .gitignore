@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.mt5
+.claude
+*.tsbuildinfo
+npm-debug.log*
+/test-*.mjs
+/test_*.mjs
